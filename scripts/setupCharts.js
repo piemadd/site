@@ -37,6 +37,9 @@ const chartOptions = {
   }
 };
 
+const analyticsLoadingMessageElement = document.getElementById('analyticsLoadingMessage');
+const analyticsSiteSelectorElement = document.getElementById('analyticsSiteSelector');
+const selectedSite = 'all';
 
 const setupCharts = () => {
   //getting site analytics
@@ -233,13 +236,14 @@ const setupCharts = () => {
       );
 
       //replace the loading message
-      document.getElementById('analyticsLoadingMessage').innerText = 'Past 30 Days via Cloudflare Analytics'
+      analyticsLoadingMessageElement.innerText = 'Past 30 Days via Cloudflare Analytics';
+      //analyticsSiteSelectorElement.style.display = 'block';
     })
     .catch(e => { //ye olde error catching
       console.error(e)
 
       //putting the error text on the default text element
-      document.getElementById('analyticsLoadingMessage').innerText = 'There was an error loading the infrastructure analytics. Please try again later.';
+      analyticsLoadingMessageElement.innerText = 'There was an error loading the infrastructure analytics. Please try again later.';
     })
 };
 
