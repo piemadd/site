@@ -1,7 +1,7 @@
 :root {
   --bg: #11111f;
-  --bg2: hsl(240, 29%, 12%);
-  --bg3: hsl(240, 29%, 17%);
+  --bg2: #161627;
+  --bg3: #1f1f38;
   --fg: #e0e0e0;
   --e1: #f14257;
   --e2: #f16542;
@@ -13,7 +13,7 @@
   --c5: #f6dcac;
 }
 
-@keyframes AnimationName {
+@keyframes hoverFillThingyIDK {
   0% {
     background-position: 24% 0%;
   }
@@ -51,10 +51,6 @@ a:hover {
   text-decoration: underline var(--e1);
 }
 
-h1>a {
-  /* white-space: nowrap; */
-}
-
 h1 {
   font-size: 3em;
   font-weight: 300;
@@ -73,7 +69,7 @@ h1 span:hover {
   background: linear-gradient(88deg, #f16542, #4284f1);
   background-size: 1000% 1000%;
 
-  animation: AnimationName 3s ease infinite;
+  animation: hoverFillThingyIDK 3s ease infinite;
   background-clip: text;
   -webkit-background-clip: text;
 }
