@@ -213,7 +213,6 @@ div.project h4 {
 }
 
 div.analyticsHolder {
-
   display: grid;
   grid-gap: 0.5rem;
   grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -262,3 +261,11 @@ new Date().toLocaleString([], {
   hourCycle: 'h23'
 })
 */
+
+sup.reg {
+  font-size: 0.5em;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+  top: -0.9em;
+}
